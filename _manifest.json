@@ -1,0 +1,35 @@
+{
+  "manifest_version": 2,
+  "id": "nxtsl.galgame",
+  "version": "0.1.0",
+  "name": "Galgame文字剧情",
+  "description": "在群聊或私聊中游玩轻量文字视觉小说分支剧情。",
+  "author": {
+    "name": "NXTSL",
+    "url": "https://github.com/NXTSL/maibot-galgame"
+  },
+  "license": "MIT",
+  "host_application": {
+    "min_version": "1.0.0",
+    "max_version": "99.99.99"
+  },
+  "sdk": {
+    "min_version": "1.0.0",
+    "max_version": "99.99.99"
+  },
+  "dependencies": [],
+  "plugin_type": "feature",
+  "capabilities": [
+    "command",
+    "send.text"
+  ],
+  "urls": {
+    "repository": "https://github.com/NXTSL/maibot-galgame",
+    "homepage": "https://github.com/NXTSL/maibot-galgame",
+    "documentation": "https://github.com/NXTSL/maibot-galgame#readme",
+    "issues": "https://github.com/NXTSL/maibot-galgame/issues"
+  },
+  "i18n": {
+    "default_locale": "zh-CN"
+  }
+}
